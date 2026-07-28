@@ -2,6 +2,8 @@ import bpy
 import math
 import os
 
+import utils.transport
+import utils.session
 # Clear existing objects
 bpy.ops.object.select_all(action='SELECT')
 bpy.ops.object.delete()
